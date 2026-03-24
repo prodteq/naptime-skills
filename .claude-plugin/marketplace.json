@@ -1,0 +1,19 @@
+{
+  "name": "naptime-skills",
+  "owner": { "name": "prodteq" },
+  "metadata": {
+    "description": "Custom Claude Code skills by prodteq",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "naptime-skills",
+      "description": "Custom Claude Code skills by prodteq",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./pareto-learning"
+      ]
+    }
+  ]
+}
